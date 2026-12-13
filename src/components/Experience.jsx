@@ -16,7 +16,7 @@ export default function Experience() {
           id="experience-heading"
           eyebrow="Experience"
           title="Where I have been building."
-          intro="Frontend development for document workflows, payroll, registration, and CA firm operations at TaraFirst Fintech."
+          intro="Frontend development for document workflows, payroll, registration, and CA firm operations at Tara First Fintech."
           dark
         />
         <Box
