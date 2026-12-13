@@ -23,7 +23,7 @@ export default function About() {
           id="about-heading"
           eyebrow="About"
           title="Interfaces for real business work."
-          intro="Frontend developer with 1+ year of experience, including an internship at Tara First Fintech Private Limited."
+          intro="Frontend developer with 1+ year of experience, including an internship at Tara First Fintechs Private Limited."
         />
         <Box
           sx={{

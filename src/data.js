@@ -8,7 +8,7 @@ export const profile = {
   phoneHref: 'tel:+919652578254',
   linkedin: 'https://www.linkedin.com/in/anil-kumar-pamarthi-6135483b5',
   photo: '/profile.jpg',
-  company: 'Tara First Fintech Private Limited',
+  company: 'Tara First Fintechs Private Limited',
   role: 'Frontend Developer',
   dates: 'May 2025 — Present',
 }
@@ -73,7 +73,7 @@ export const projectTechnologies = [
 ]
 
 export const experience = {
-  company: 'Tara First Fintech Private Limited',
+  company: 'Tara First Fintechs Private Limited',
   role: 'Frontend Developer',
   dates: 'May 2025 — Present',
   summary:

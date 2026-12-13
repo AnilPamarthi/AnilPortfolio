@@ -1,7 +1,7 @@
 ﻿PAMARTHI ANIL KUMAR 
 +91 9652578254 | anilkumarpamarthi380@gmail.com | LinkedIn 
 PROFESSIONAL SUMMARY  
-Frontend Developer with 1+ year of experience, including internship experience at Tara First Fintech 
+Frontend Developer with 1+ year of experience, including internship experience at Tara First Fintechs 
 Private Limited. Skilled in building responsive and scalable web applications using React.js, JavaScript, 
 HTML, CSS, and Material UI. Experienced in API integration, dynamic routing, reusable component 
 development, and user-focused UI design. Worked on business automation platforms including payroll 
@@ -30,7 +30,7 @@ management.
 ∩é╖ Git & GitHub - Version control, branching strategies, and PR-based development workflows.  
 ∩é╖ Postman - API testing and validation during integration.  
 WORK EXPERIENCE 
-Tara First Fintech Private Limited ΓÇô Frontend Developer          May 2025 - Present  
+Tara First Fintechs Private Limited ΓÇô Frontend Developer          May 2025 - Present  
 Developed and maintained a responsive web interface for automating business document workflows and 
 user management  
 Technologies: React.js, Material UI(MUI), HTML, CSS, JavaScript, REST APIs,postman(API Tool) 
