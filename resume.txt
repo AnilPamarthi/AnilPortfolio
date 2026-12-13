@@ -1,0 +1,79 @@
+﻿PAMARTHI ANIL KUMAR 
++91 9652578254 | anilkumarpamarthi380@gmail.com | LinkedIn 
+PROFESSIONAL SUMMARY  
+Frontend Developer with 1+ year of experience, including internship experience at TaraFirst Fintech 
+Private Limited. Skilled in building responsive and scalable web applications using React.js, JavaScript, 
+HTML, CSS, and Material UI. Experienced in API integration, dynamic routing, reusable component 
+development, and user-focused UI design. Worked on business automation platforms including payroll 
+management, CA firm modules, and document drafting systems. Additionally, proficient in Python and Django 
+for backend development, REST API design, database management, and building scalable web applications. 
+TECHNICAL SKILLS 
+∩é╖ Python - Developed backend logic, automation scripts, and REST API integrations for web 
+applications. 
+∩é╖ Django - Built secure and scalable backend applications with ORM, authentication, middleware, 
+admin customization, and multi-tenant architecture support. 
+∩é╖ Django REST Framework (DRF) - Developed RESTful APIs with JWT authentication, serializers, 
+permissions, pagination, filtering, and API validation. 
+∩é╖ PostgreSQL - Designed relational database schemas, wrote SQL queries, and managed structured 
+data for backend applications. 
+∩é╖ MySQL - Managed relational database operations, schema design, and CRUD-based backend 
+integrations. 
+∩é╖ React.js - Built scalable, component-based user interfaces using functional components, Hooks 
+(useState , useEffect , useMemo, useCallback), and reusable UI patterns for high-performance web 
+applications.  
+∩é╖ Redux Toolkit - Implemented centralized state management for complex application data 
+(authentication, user roles, API states) with slices, async thunks, and improved reducer logic.  
+∩é╖ JavaScript (ES6+) - Implemented dynamic and interactive frontend logic using modern JavaScript 
+features such as async/await, arrow functions, destructuring, and array methods.  
+∩é╖ Material UI (MUI) - Responsive UI development, theming, reusable components, and layout 
+management. 
+∩é╖ Git & GitHub - Version control, branching strategies, and PR-based development workflows.  
+∩é╖ Postman - API testing and validation during integration.  
+WORK EXPERIENCE 
+TaraFirst Fintech Private Limited ΓÇô Frontend Developer          May 2025 - Present  
+Developed and maintained a responsive web interface for automating business document workflows and 
+user management  
+Technologies: React.js, Material UI(MUI), HTML, CSS, JavaScript, REST APIs,postman(API Tool) 
+∩é╖ Built dynamic and responsive user interfaces using React.js and Material UI for business workflow 
+automation.  
+∩é╖ Built and maintained modules for document drafting, registration processes, payroll management, 
+and CA firm operations   
+∩é╖ Integrated REST APIs for data fetching, form submission, validation, and real-time data updates.  
+∩é╖ Performed API testing and request validation using Postman to ensure smooth backend integration.  
+∩é╖ Enhanced UI/UX using MUI components for a modern and consistent design. 
+∩é╖ Implemented reusable components to ensure scalability and faster development.  
+PERSONAL PROJECTS 
+Language Detection 
+     Developed an NLP-based system to automatically identify the language of given text inputs using 
+machine   learning techniques. 
+Tech Stack: Python, NLP, Scikit-learn 
+∩é╖ Trained and tested models to accurately classify multiple languages.  
+∩é╖ Preprocessed text data for feature extraction and model optimization.  
+∩é╖ Enabled real-time language identification for multilingual text inputs. 
+Multi-Vendor E-commerce Platform 
+      Built a production-ready multi-vendor e-commerce platform with secure authentication, order 
+management, and RESTful APIs, supporting multiple vendors and customers. 
+Tech Stack: Python, Django, Django REST Framework, PostgreSQL, Redis, Celery, JWT, Docker 
+∩é╖ Developed scalable REST APIs for authentication, product catalog, cart, orders, payments, and 
+vendor dashboards.  
+∩é╖ Implemented role-based authorization, JWT authentication, email notifications, and background task 
+processing using Celery and Redis.  
+∩é╖ Improved application performance through database optimization, caching, pagination, and efficient 
+query handling.  
+∩é╖ Deployed the application using Docker with environment-based configuration and API 
+documentation using Swagger. 
+EDUCATION  
+B.Tech - Bachelor of Technology in CSE(Artificial Intelligence)               2021-2025 
+Sri Vasavi Engineering College   
+CERTIFICATES 
+∩é╖ Python Programming Certification ΓÇô Udemy. 
+∩é╖ JavaScript Essentials ΓÇô Cisco Networking Academy. 
+SOFT SKILLS 
+∩é╖ Problem-solving & analytical thinking.  
+∩é╖ Effective communication & teamwork.  
+∩é╖ Adaptable and quick learner.  
+∩é╖ Leadership & decision-making.  
+∩é╖ Time management & organization. 
+LANGUAGES 
+∩é╖ English 
+∩é╖ Telugu 
